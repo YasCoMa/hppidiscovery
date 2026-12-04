@@ -52,5 +52,7 @@ conda env export > hp_ppi_augmentation.yml
 ## Reference
 Martins, Y. C., Ziviani, A., Cerqueira e Costa, M. D. O., Cavalcanti, M. C. R., Nicolás, M. F., & de Vasconcelos, A. T. R. (2023). PPIntegrator: semantic integrative system for protein–protein interaction and application for host–pathogen datasets. Bioinformatics Advances, 3(1), vbad067.
 
+Link: https://academic.oup.com/bioinformaticsadvances/article/3/1/vbad067/7188121
+
 ## Bug Report
 Please, use the [Issues](https://github.com/YasCoMa/hppidiscovery/issues) tab to report any bug.
